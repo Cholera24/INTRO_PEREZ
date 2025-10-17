@@ -1,0 +1,31 @@
+ .navbar{
+            background-color: darkgreen;
+            color: white;
+            padding:1px;
+            width: 250px;
+            border-radius: 40px;
+            font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+        }
+        .navbar a{
+            color:aliceblue;
+            text-decoration: none;
+            font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+        }
+        .navbar li{
+            display: inline-flex;
+            margin-right: 10px;
+            font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+        }
+        h1{
+            color:beige
+            padding:20px;
+            font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+        
